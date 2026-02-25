@@ -1,0 +1,2 @@
+[console_scripts]
+rem-mcp = src.main:main
